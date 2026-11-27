@@ -117,7 +117,7 @@ VGA 화면의 노트와 비교하여 게임 판정 및 점수를 계산하는 FP
 
 ### Block Diagram
 
-<img src="images/vga_cam_bd.png">
+<img src="images/vga_cam_bd.svg">
 
 ### Camera Interface
 
